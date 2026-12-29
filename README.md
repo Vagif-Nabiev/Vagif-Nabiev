@@ -91,8 +91,9 @@ Core Skills: Technical reporting, stakeholder documentation, requirements gather
 <div align="center">  <img src="https://komarev.com/ghpvc/?username=Vagif-Nabiev&label=Profile%20Views&color=0D47A1&style=for-the-badge" alt="Profile Views" />  
 
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Vagif-Nabiev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Vagif's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vagif-Nabiev&layout=compact&theme=tokyonight&hide_border=true&count_private=true" alt="Top Languages" />  
+ <img height="165" src="https://github-stats-extended.vercel.app/api?username=Vagif-Nabiev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Vagif's GitHub Stats" />
+
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Vagif-Nabiev&layout=compact&theme=tokyonight&hide_border=true&count_private=true" alt="Top Languages" />
 
 
   <img src="https://streak-stats.demolab.com/?user=Vagif-Nabiev&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" /></div>
