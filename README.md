@@ -10,7 +10,7 @@
 <a href="https://www.kaggle.com/vagifnabiev">
   <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
 </a>
-<a href="https://drive.google.com/file/d/1m6zKvB4P0veP3oL8OVFOQmAUCxslcpd1/view?usp=drive_link">
+<a href="https://drive.google.com/file/d/1m6zKvB4P0veP3oL8OVFOQmAUCxslcpd1/view">
   <img src="https://img.shields.io/badge/Resume-4CAF50?style=for-the-badge&logo=read-the-docs&logoColor=white" alt="Resume" />
 </a></div>
 👋 About Me
